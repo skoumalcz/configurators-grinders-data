@@ -1,0 +1,861 @@
+{
+  "header": "Konfigurátor brusek",
+  "logo": "image/haim.png",
+  "models": [
+    {
+      "model_id": "h01",
+      "model_name": "H01",
+      "model_cazer_id": null,
+      "model_description": "Univerzální pásová bruska se širokou škálou výměnného příslušenství a doplňků.",
+      "model_price": 28090.91,
+      "model_image": "image/H01J.jpg",
+      "model_variants": [
+        {
+          "model_variant_id": "h01m15j",
+          "model_variant_name": "Jednorychlostní, 1.5kW motor",
+          "model_variant_cazer_id": "mv01",
+          "model_variant_supplement": 0,
+          "model_variant_image": "image/H01J.jpg",
+          "model_variant_default": true
+        },
+        {
+          "model_variant_id": "h01m22j",
+          "model_variant_name": "Jednorychlostní, 2.2kW motor",
+          "model_variant_cazer_id": "mv02",
+          "model_variant_supplement": 1652.89,
+          "model_variant_image": "image/H01J.jpg",
+          "model_variant_default": false
+        },
+        {
+          "model_variant_id": "h01m15p",
+          "model_variant_name": "Plynulá regulace, 1.5kW motor",
+          "model_variant_cazer_id": "mv03",
+          "model_variant_supplement": 6611.57,
+          "model_variant_image": "image/H01P.jpg",
+          "model_variant_default": false
+        },
+        {
+          "model_variant_id": "h01m22p",
+          "model_variant_name": "Plynulá regulace, 2.2kW motor",
+          "model_variant_cazer_id": "mv04",
+          "model_variant_supplement": 9421.49,
+          "model_variant_image": "image/H01P.jpg",
+          "model_variant_default": false
+        }
+      ],
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "model_id": "h02",
+      "model_name": "H02",
+      "model_cazer_id": null,
+      "model_description": "Univerzální pásová bruska se širokou škálou výměnného příslušenství a doplňků.",
+      "model_price": 36355.37,
+      "model_image": "image/H02J.jpg",
+      "model_variants": [
+        {
+          "model_variant_id": "h02m15j",
+          "model_variant_name": "Jednorychlostní, 1.5kW motor",
+          "model_variant_cazer_id": "mv05",
+          "model_variant_supplement": 0,
+          "model_variant_image": "image/H02J.jpg",
+          "model_variant_default": true
+        },
+        {
+          "model_variant_id": "h02m22j",
+          "model_variant_name": "Jednorychlostní, 2.2kW motor",
+          "model_variant_cazer_id": "mv06",
+          "model_variant_supplement": 2479.34,
+          "model_variant_image": "image/H02J.jpg",
+          "model_variant_default": false
+        },
+        {
+          "model_variant_id": "h02m15p",
+          "model_variant_name": "Plynulá regulace, 1.5kW motor",
+          "model_variant_cazer_id": "mv07",
+          "model_variant_supplement": 8264.46,
+          "model_variant_image": "image/H02P.jpg",
+          "model_variant_default": false
+        },
+        {
+          "model_variant_id": "h02m22p",
+          "model_variant_name": "Plynulá regulace, 2.2kW motor",
+          "model_variant_cazer_id": "mv08",
+          "model_variant_supplement": 11570.25,
+          "model_variant_image": "image/H02P.jpg",
+          "model_variant_default": false
+        }
+      ],
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "model_id": "h03",
+      "model_name": "H03",
+      "model_cazer_id": null,
+      "model_description": "Hlavní předností této pásové brusky je možnost použití i v horizontální poloze a její široká škála volitelného příslušenství .",
+      "model_price": 28090.91,
+      "model_image": "image/H03J.jpg",
+      "model_variants": [
+        {
+          "model_variant_id": "h03m15j",
+          "model_variant_name": "Jednorychlostní, 1.5kW motor",
+          "model_variant_cazer_id": "mv09",
+          "model_variant_supplement": 0,
+          "model_variant_image": "image/H03J.jpg",
+          "model_variant_default": true
+        },
+        {
+          "model_variant_id": "h03m15p",
+          "model_variant_name": "Plynulá regulace, 1.5kW motor",
+          "model_variant_cazer_id": "mv10",
+          "model_variant_supplement": 6611.57,
+          "model_variant_image": "image/H03P.jpg",
+          "model_variant_default": false
+        }
+      ],
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "model_id": "h31",
+      "model_name": "H31",
+      "model_cazer_id": null,
+      "model_description": "Ve srovnání s modelem H03 V2 nabízí tento stroj řadu významných vylepšení. Má delší pás o rozměru 50×2000 mm, větší kladky o průměru 100 mm i větší hnací kolo s průměrem 180 mm. Díky těmto úpravám je chod zařízení tišší, dochází k menšímu zahřívání a opotřebení ložisek a zároveň je dosažitelná vyšší rychlost pásu až 30 m/s. Konstrukce je celkově masivnější, přičemž jeden opěrný stolek slouží pro obě pracovní polohy a je možné jej také naklápět. Součástí vylepšení je i použití plynové vzpěry.",
+      "model_price": 44619.83,
+      "model_image": "image/H31P.jpg",
+      "model_variants": [
+        {
+          "model_variant_id": "h31m15p",
+          "model_variant_name": "Plynulá regulace, 1.5kW motor",
+          "model_variant_cazer_id": "mv11",
+          "model_variant_supplement": 0,
+          "model_variant_image": "image/H31P.jpg",
+          "model_variant_default": true
+        },
+        {
+          "model_variant_id": "h31m22p",
+          "model_variant_name": "Plynulá regulace, 2.2kW motor",
+          "model_variant_cazer_id": "mv12",
+          "model_variant_supplement": 4132.23,
+          "model_variant_image": "image/H31P.jpg",
+          "model_variant_default": false
+        }
+      ],
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "model_id": "h05",
+      "model_name": "H05",
+      "model_cazer_id": null,
+      "model_description": "Tato průmyslová pásová bruska vyniká jednoduchou obsluhou a vysokým výkonem. Robustní a masivní konstrukce zajišťuje dlouhou životnost a stabilitu při práci. Díky rychlé výměně brusného pásu je možné efektivně reagovat na různé pracovní potřeby, které dále rozšiřuje široký sortiment přídavných komponentů. Bruska nabízí volný pás s osovou roztečí kladek 400 mm, možnost použití kontaktních kol různých průměrů a šířek až do průměru 500 mm, a také funkci rovné brusky s podpěrou pásu. Úhel rovné brusky i volného pásu lze snadno nastavit, což umožňuje přesné přizpůsobení konkrétní aplikaci.",
+      "model_price": 59495.87,
+      "model_image": "image/H05P.jpg",
+      "model_variants": [
+        {
+          "model_variant_id": "h05m3p",
+          "model_variant_name": "Plynulá regulace, 3kW motor",
+          "model_variant_cazer_id": "mv13",
+          "model_variant_supplement": 0,
+          "model_variant_image": "image/H05P.jpg",
+          "model_variant_default": true
+        }
+      ],
+      "variant_label": "Vyberte variantu:"
+    }
+  ],
+  "accessories": [
+    {
+      "accessory_id": "e_kontaktni_kolo_h01",
+      "accessory_name": "Kontaktní kolo H01",
+      "accessory_cazer_id": "e01",
+      "accessory_description": "Kontaktní kolo je vhodné k hrubému i finálnímu broušení. Běžná tvrdost pogumování je 55-60Sh. Možnost použití opěrného stolku. Hmotnost cca 10 kg. Max. teplota povrchu 70°C, jinak dojde k deformaci pogumování.",
+      "accessory_price": 6198.35,
+      "accessory_compatibility": [
+        "h01"
+      ],
+      "accessory_image": "image/kontaktnikolo.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "h01_150x50",
+          "accessory_variant_name": "150x50",
+          "accessory_variant_supplement": 0,
+          "accessory_variant_default": true
+        },
+        {
+          "accessory_variant_id": "H01-200x50",
+          "accessory_variant_name": "200x50",
+          "accessory_variant_supplement": 826.45,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H01-250x50",
+          "accessory_variant_name": "250x50",
+          "accessory_variant_supplement": 1652.89,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H01-300x50",
+          "accessory_variant_name": "300x50",
+          "accessory_variant_supplement": 2479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_kontaktni_kolo_h02",
+      "accessory_name": "Kontaktní kolo H02",
+      "accessory_cazer_id": "e02",
+      "accessory_description": "Kontaktní kolo je vhodné k hrubému i finálnímu broušení. Běžná tvrdost pogumování je 55-60Sh. Možnost použití opěrného stolku. Hmotnost cca 10 kg. Max. teplota povrchu 70°C, jinak dojde k deformaci pogumování.",
+      "accessory_price": 6198.35,
+      "accessory_compatibility": [
+        "h02"
+      ],
+      "accessory_image": "image/kontaktnikolo.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "H02-150x50",
+          "accessory_variant_name": "150x50",
+          "accessory_variant_supplement": 0,
+          "accessory_variant_default": true
+        },
+        {
+          "accessory_variant_id": "H02-200x50",
+          "accessory_variant_name": "200x50",
+          "accessory_variant_supplement": 826.45,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H02-250x50",
+          "accessory_variant_name": "250x50",
+          "accessory_variant_supplement": 1652.89,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H02-300x50",
+          "accessory_variant_name": "300x50",
+          "accessory_variant_supplement": 2479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_kontaktni_kolo_h03",
+      "accessory_name": "Kontaktní kolo H03",
+      "accessory_cazer_id": "e03",
+      "accessory_description": "Kontaktní kolo je vhodné k hrubému i finálnímu broušení. Běžná tvrdost pogumování je 55-60Sh. Možnost použití opěrného stolku. Hmotnost cca 10 kg. Max. teplota povrchu 70°C, jinak dojde k deformaci pogumování.",
+      "accessory_price": 6198.35,
+      "accessory_compatibility": [
+        "h03"
+      ],
+      "accessory_image": "image/kontaktnikolo.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "H03-150x50",
+          "accessory_variant_name": "150x50",
+          "accessory_variant_supplement": 0,
+          "accessory_variant_default": true
+        },
+        {
+          "accessory_variant_id": "H03-200x50",
+          "accessory_variant_name": "200x50",
+          "accessory_variant_supplement": 826.45,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H03-250x50",
+          "accessory_variant_name": "250x50",
+          "accessory_variant_supplement": 1652.89,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H03-300x50",
+          "accessory_variant_name": "300x50",
+          "accessory_variant_supplement": 2479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_kontaktni_kolo_h31",
+      "accessory_name": "Kontaktní kolo H31",
+      "accessory_cazer_id": "e04",
+      "accessory_description": "Kontaktní kolo je vhodné k hrubému i finálnímu broušení. Běžná tvrdost pogumování je 55-60Sh. Možnost použití opěrného stolku. Hmotnost cca 10 kg. Max. teplota povrchu 70°C, jinak dojde k deformaci pogumování.",
+      "accessory_price": 6198.35,
+      "accessory_compatibility": [
+        "h31"
+      ],
+      "accessory_image": "image/kontaktnikolo.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "H31-150x50",
+          "accessory_variant_name": "150x50",
+          "accessory_variant_supplement": 0,
+          "accessory_variant_default": true
+        },
+        {
+          "accessory_variant_id": "H31-200x50",
+          "accessory_variant_name": "200x50",
+          "accessory_variant_supplement": 826.45,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H31-250x50",
+          "accessory_variant_name": "250x50",
+          "accessory_variant_supplement": 1652.89,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H31-300x50",
+          "accessory_variant_name": "300x50",
+          "accessory_variant_supplement": 2479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_drazak_kladek_h01",
+      "accessory_name": "Držák malých kladek pro H01 ",
+      "accessory_cazer_id": "e05",
+      "accessory_description": "Držák malých kladek MK50 je určen k broušení a odjehlování vnitřních rádiusů. Výměnné kladky mohou být ocelové nebo pogumované, přičemž samotná kladka není součástí dodávky. Nosná tyč má profil 40×40×550 mm a je možné použít kladky o průměru 12–48 mm. Celková hmotnost držáku je přibližně 8 kg.",
+      "accessory_price": 2305.79,
+      "accessory_compatibility": [
+        "h01"
+      ],
+      "accessory_image": "image/drzakkladek.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana12",
+          "accessory_variant_name": "12 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana18",
+          "accessory_variant_name": "18 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana24",
+          "accessory_variant_name": "24 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana30",
+          "accessory_variant_name": "30 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana36",
+          "accessory_variant_name": "36 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana42",
+          "accessory_variant_name": "42 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana48",
+          "accessory_variant_name": "48 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": true,
+      "variant_label": "Vyberte variantu malých kladek (je možné vybrat i více variant):"
+    },
+    {
+      "accessory_id": "e_drazak_kladek_h02",
+      "accessory_name": "Držák malých kladek pro H02",
+      "accessory_cazer_id": "e06",
+      "accessory_description": "Držák malých kladek MK50 je vhodný k broušení a odjehlování vnitřních rádiusů a umožňuje použití výměnných ocelových či pogumovaných kladek. Kladka není součástí dodávky. Nosná tyč má profil 40×40×550 mm a jsou podporovány kladky s průměrem 12–48 mm. Hmotnost držáku činí zhruba 8 kg.",
+      "accessory_price": 2305.79,
+      "accessory_compatibility": [
+        "h02"
+      ],
+      "accessory_image": "image/drzakkladek.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana12",
+          "accessory_variant_name": "12 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana18",
+          "accessory_variant_name": "18 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana24",
+          "accessory_variant_name": "24 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana30",
+          "accessory_variant_name": "30 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana36",
+          "accessory_variant_name": "36 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana42",
+          "accessory_variant_name": "42 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana48",
+          "accessory_variant_name": "48 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": true,
+      "variant_label": "Vyberte variantu malých kladek (je možné vybrat i více variant):"
+    },
+    {
+      "accessory_id": "e_drazak_kladek_h03",
+      "accessory_name": "Držák malých kladek pro H03",
+      "accessory_cazer_id": "e07",
+      "accessory_description": "Držák malých kladek H03 je určen pro přesné broušení a odjehlování vnitřních rádiusů. Lze do něj použít ocelové nebo pogumované výměnné kladky; kladky ani opěrný stolek nejsou součástí dodávky. Profil nosné tyče je 30×30×550 mm a podporované průměry kladek jsou 12–48 mm. Celková hmotnost držáku je 6 kg.",
+      "accessory_price": 2305.79,
+      "accessory_compatibility": [
+        "h03"
+      ],
+      "accessory_image": "image/drzakkladek.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana12",
+          "accessory_variant_name": "12 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana18",
+          "accessory_variant_name": "18 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana24",
+          "accessory_variant_name": "24 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana30",
+          "accessory_variant_name": "30 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana36",
+          "accessory_variant_name": "36 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana42",
+          "accessory_variant_name": "42 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana48",
+          "accessory_variant_name": "48 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": true,
+      "variant_label": "Vyberte variantu malých kladek (je možné vybrat i více variant):"
+    },
+    {
+      "accessory_id": "e_drazak_kladek_h31",
+      "accessory_name": "Držák malých kladek pro H31",
+      "accessory_cazer_id": "e08",
+      "accessory_description": "Držák malých kladek H31 slouží k broušení a odjehlování vnitřních rádiusů a umožňuje použití ocelových i pogumovaných kladek. Kladky ani opěrný stolek nejsou součástí dodávky. Nosná tyč má profil 30×30×550 mm a je kompatibilní s kladkami o průměru 12–48 mm. Hmotnost držáku je 6 kg.",
+      "accessory_price": 2305.79,
+      "accessory_compatibility": [
+        "h31"
+      ],
+      "accessory_image": "image/drzakkladek.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana12",
+          "accessory_variant_name": "12 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana18",
+          "accessory_variant_name": "18 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana24",
+          "accessory_variant_name": "24 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana30",
+          "accessory_variant_name": "30 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana36",
+          "accessory_variant_name": "36 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana42",
+          "accessory_variant_name": "42 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "e_malaKladkaPogumovana48",
+          "accessory_variant_name": "48 mm",
+          "accessory_variant_supplement": 1479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": true,
+      "variant_label": "Vyberte variantu malých kladek (je možné vybrat i více variant):"
+    },
+    {
+      "accessory_id": "e_trojkladka_h01",
+      "accessory_name": "Trojkladka H01",
+      "accessory_cazer_id": "e09",
+      "accessory_description": "Trojkladka 50 je určena k profilovému a finálnímu broušení. Pogumování kladek má běžnou tvrdost 60–70 Sh, přičemž průměry jednotlivých kladek jsou 80, 60 a 42 mm s tolerancí −1 mm. Nosná tyč má profil 40×40×550 mm a kladky jsou vyrobeny z polyuretanu o tvrdosti 55–60 Sh. Maximální povolená teplota povrchu je 70 °C, při jejím překročení může dojít k deformaci pogumování.",
+      "accessory_price": 7760.33,
+      "accessory_compatibility": [
+        "h01"
+      ],
+      "accessory_image": "image/trojkladka.jpg",
+      "accessory_variants": [],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_trojkladka_h02",
+      "accessory_name": "Trojkladka H02",
+      "accessory_cazer_id": "e10",
+      "accessory_description": "Trojkladka 50 je vhodná pro profilové i finální broušení a standardně je opatřena pogumováním o tvrdosti 60–70 Sh. Kladky mají průměry 80, 60 a 42 mm s tolerancí −1 mm. Konstrukce využívá nosnou tyč s profilem 40×40×550 mm a kladky jsou z polyuretanu o tvrdosti 55–60 Sh. Maximální teplota povrchu při provozu je 70 °C, jinak může dojít k poškození pogumované vrstvy.",
+      "accessory_price": 7760.33,
+      "accessory_compatibility": [
+        "h02"
+      ],
+      "accessory_image": "image/trojkladka.jpg",
+      "accessory_variants": [],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_trojkladka_h03",
+      "accessory_name": "Trojkladka H03",
+      "accessory_cazer_id": "e11",
+      "accessory_description": "Trojkladka 50 je určena k profilovému i finálnímu broušení. Pogumování kladek má standardní tvrdost 60–70 Sh a průměry kladek jsou 80, 60 a 42 mm s tolerancí −1 mm. Nosná tyč má profil 40×40×550 mm. (Pokud chceš, doplním materiál a teplotní údaje stejně jako u ostatních variant.)",
+      "accessory_price": 7760.33,
+      "accessory_compatibility": [
+        "h03"
+      ],
+      "accessory_image": "image/trojkladka.jpg",
+      "accessory_variants": [],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_trojkladka_h31",
+      "accessory_name": "Trojkladka H31",
+      "accessory_cazer_id": "e12",
+      "accessory_description": "Trojkladka H31 slouží k profilovému a finálnímu broušení a je vybavena pogumováním o tvrdosti 55–60 Sh. Průměry kladek jsou 80, 60 a 42 mm s tolerancí −1 mm. Nosná tyč má profil 30×30×550 mm a použité kladky jsou vyrobeny z polyuretanu o tvrdosti 60–70 Sh. Při provozu nesmí povrchová teplota překročit 70 °C, aby nedošlo k deformaci pogumování.",
+      "accessory_price": 7760.33,
+      "accessory_compatibility": [
+        "h31"
+      ],
+      "accessory_image": "image/trojkladka.jpg",
+      "accessory_variants": [],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_kolo_drazkovane_h01",
+      "accessory_name": "Kontaktní kolo drážkované H01",
+      "accessory_cazer_id": "e13",
+      "accessory_description": "Kontaktní kolo s drážkovaným povrchem je ideální zejména pro hrubé broušení a pro aplikace vyžadující velké úběry materiálu, přičemž drážky zároveň zajišťují lepší chlazení během práce. Lze jej využít i pro finální broušení a v případě potřeby je možné doplnit jej o opěrný stolek. Nosná tyč má profil 40×40×500 mm, celková hmotnost sestavy je přibližně 10 kg a povrch kola je vyroben z polyuretanu o tvrdosti 55–60 Sh. Maximální povolená teplota povrchu je 70 °C — její překročení může způsobit deformaci pogumování.",
+      "accessory_price": 6198.35,
+      "accessory_compatibility": [
+        "h01"
+      ],
+      "accessory_image": "image/drazkovanekolo.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "H01-drazkovane-150x50",
+          "accessory_variant_name": "150x50",
+          "accessory_variant_supplement": 0,
+          "accessory_variant_default": true
+        },
+        {
+          "accessory_variant_id": "H01-drazkovane-200x50",
+          "accessory_variant_name": "200x50",
+          "accessory_variant_supplement": 826.45,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H01-drazkovane-250x50",
+          "accessory_variant_name": "250x50",
+          "accessory_variant_supplement": 1652.89,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H01-drazkovane-300x50",
+          "accessory_variant_name": "300x50",
+          "accessory_variant_supplement": 2479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_kolo_drazkovane_h02",
+      "accessory_name": "Kontaktní kolo drážkované H02",
+      "accessory_cazer_id": "e14",
+      "accessory_description": "Kontaktní kolo s drážkovaným povrchem je ideální zejména pro hrubé broušení a pro aplikace vyžadující velké úběry materiálu, přičemž drážky zároveň zajišťují lepší chlazení během práce. Lze jej využít i pro finální broušení a v případě potřeby je možné doplnit jej o opěrný stolek. Nosná tyč má profil 40×40×500 mm, celková hmotnost sestavy je přibližně 10 kg a povrch kola je vyroben z polyuretanu o tvrdosti 55–60 Sh. Maximální povolená teplota povrchu je 70 °C — její překročení může způsobit deformaci pogumování.",
+      "accessory_price": 6198.35,
+      "accessory_compatibility": [
+        "h02"
+      ],
+      "accessory_image": "image/drazkovanekolo.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "H02-drazkovane-150x50",
+          "accessory_variant_name": "150x50",
+          "accessory_variant_supplement": 0,
+          "accessory_variant_default": true
+        },
+        {
+          "accessory_variant_id": "H02-drazkovane-200x50",
+          "accessory_variant_name": "200x50",
+          "accessory_variant_supplement": 826.45,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H02-drazkovane-250x50",
+          "accessory_variant_name": "250x50",
+          "accessory_variant_supplement": 1652.89,
+          "accessory_variant_default": false
+        },
+        {
+          "accessory_variant_id": "H02-drazkovane-300x50",
+          "accessory_variant_name": "300x50",
+          "accessory_variant_supplement": 2479.34,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_rovna_bruska_h01",
+      "accessory_name": "Rovná bruska H01",
+      "accessory_cazer_id": "e15",
+      "accessory_description": "Rovná bruska je určena pro přesné rovinné broušení ploch a umožňuje nastavení pracovní plochy v rozmezí 0–45°, což zajišťuje flexibilní použití pro různé aplikace. Pro pohodlnější a stabilnější práci se doporučuje použití opěrného stolku, který však není součástí dodávky.",
+      "accessory_price": 7355.37,
+      "accessory_compatibility": [
+        "h01"
+      ],
+      "accessory_image": "image/rovnabruskaH01.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "a-rovna-bruska-H01-zaklad",
+          "accessory_variant_name": "Základní provedení",
+          "accessory_variant_supplement": 0,
+          "accessory_variant_default": true
+        },
+        {
+          "accessory_variant_id": "a-rovna-bruska-H01-profi",
+          "accessory_variant_name": "Lepší opěrku pásu dodat z kaleného materálu (60HRC).",
+          "accessory_variant_supplement": 1200.0,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_rovna_bruska_h03",
+      "accessory_name": "Rovná bruska H03",
+      "accessory_cazer_id": "e16",
+      "accessory_description": "Rovná bruska je určena pro přesné rovinné broušení ploch a umožňuje nastavení pracovní plochy v rozmezí 0–45°, což zajišťuje flexibilní použití pro různé aplikace. Pro pohodlnější a stabilnější práci se doporučuje použití opěrného stolku, který však není součástí dodávky.",
+      "accessory_price": 6586.78,
+      "accessory_compatibility": [
+        "h03"
+      ],
+      "accessory_image": "image/rovnabruskaH03.jpg",
+      "accessory_variants": [
+        {
+          "accessory_variant_id": "a-rovna-bruska-H03-zaklad",
+          "accessory_variant_name": "Základní provedení",
+          "accessory_variant_supplement": 0,
+          "accessory_variant_default": true
+        },
+        {
+          "accessory_variant_id": "a-rovna-bruska-H03-profi",
+          "accessory_variant_name": "Lepší opěrku pásu dodat z kaleného materálu (60HRC).",
+          "accessory_variant_supplement": 1100.0,
+          "accessory_variant_default": false
+        }
+      ],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    },
+    {
+      "accessory_id": "e_volny_pas_h01",
+      "accessory_name": "Volný pás H01",
+      "accessory_cazer_id": "e17",
+      "accessory_description": "Volný pás 50 je vhodný k broušení a odjehlování složitých tvarů a ploch. Pás je možné nastavit pod úhlem 0-45°.",
+      "accessory_price": 6859.5,
+      "accessory_compatibility": [
+        "h01"
+      ],
+      "accessory_image": "image/volnypas.jpg",
+      "accessory_variants": [],
+      "accessory_is_countable": false,
+      "multiselect_enabled": false,
+      "variant_label": "Vyberte variantu:"
+    }
+  ],
+  "products": [
+    {
+      "product_id": "a_operny_stolek_h01",
+      "product_name": "Opěrný stolek pro H01",
+      "product_cazer_id": "a01",
+      "product_description": "Opěrný stolek pro model H01 V1 je určen pro použití s příslušenstvím, jako je rovná bruska nebo kontaktní kolo. Jeho rozměry jsou 240×100×12 mm a umožňuje natočení v rozsahu 0–45°. Celková hmotnost opěrného stolku je 4,4 kg.",
+      "product_price": 1231.4,
+      "product_compatibility": [
+        "e_kontaktni_kolo_h01",
+        "e_rovna_bruska_h01"
+      ],
+      "product_image": "image/stolekH01.jpg",
+      "product_has_variants": false,
+      "variants": [],
+      "product_is_countable": false
+    },
+    {
+      "product_id": "a_odsavaci_hubice_h01",
+      "product_name": "Odsávací hubice H01",
+      "product_cazer_id": "a02",
+      "product_description": "Vnitřní průměr připojovací hadice: 100 mm. Hmotnost 3kg.",
+      "product_price": 2057.85,
+      "product_compatibility": [
+        "e_kontaktni_kolo_h01",
+        "e_rovna_bruska_h01",
+        "e_kolo_drazkovane_h01"
+      ],
+      "product_image": "image/hubiceH01.jpg",
+      "product_has_variants": false,
+      "variants": [],
+      "product_is_countable": false
+    },
+    {
+      "product_id": "a_operny_stolek_malych_kladek_h01",
+      "product_name": "Opěrný stolek pro držák malých kladek H01",
+      "product_cazer_id": "a03",
+      "product_description": "Opěrný stolek je možné použít u držáku malých kladek.",
+      "product_price": 1561.98,
+      "product_compatibility": [
+        "e_drazak_kladek_h01"
+      ],
+      "product_image": "image/stolekmalychkladekH01_H02.jpg",
+      "product_has_variants": false,
+      "variants": [],
+      "product_is_countable": false
+    },
+    {
+      "product_id": "a_operny_stolek_malych_kladek_h02",
+      "product_name": "Opěrný stolek pro držák malých kladek H02",
+      "product_cazer_id": "a04",
+      "product_description": "Opěrný stolek je možné použít u držáku malých kladek.",
+      "product_price": 1561.98,
+      "product_compatibility": [
+        "e_drazak_kladek_h02"
+      ],
+      "product_image": "image/stolekmalychkladekH01_H02.jpg",
+      "product_has_variants": false,
+      "variants": [],
+      "product_is_countable": false
+    },
+    {
+      "product_id": "a_operny_stolek_vp",
+      "product_name": "Opěrný stolek RB, KK - VP",
+      "product_cazer_id": "a05",
+      "product_description": "Opěrný stolek je možné použít u rovné brusky ve vertikální poloze a kontatního kola ve vertikální poloze.",
+      "product_price": 909.09,
+      "product_compatibility": [
+        "e_kontaktni_kolo_h03",
+        "e_rovna_bruska_h03"
+      ],
+      "product_image": "image/stolekVP.jpg",
+      "product_has_variants": false,
+      "variants": [],
+      "product_is_countable": false
+    },
+    {
+      "product_id": "a_operny_stolek_hp",
+      "product_name": "Opěrný stolek RB - HP",
+      "product_cazer_id": "a06",
+      "product_description": "Opěrný stolek je možné použít u rovné brusky v horizontální poloze.",
+      "product_price": 1404.96,
+      "product_compatibility": [
+        "e_kontaktni_kolo_h03",
+        "e_rovna_bruska_h03"
+      ],
+      "product_image": "image/stolekHP.jpg",
+      "product_has_variants": false,
+      "variants": [],
+      "product_is_countable": false
+    }
+  ]
+}
